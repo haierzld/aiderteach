@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WorkBuddy最佳实践_从一张收集表到一篇跑团战报_排版_小智科技(xiaozhi-tech) · 公众号排版预览</title>
+<style>
+  body{margin:0;background:#eef0f2;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif;-webkit-text-size-adjust:100%;}
+  .gzh-toolbar{position:fixed;top:0;left:0;right:0;height:54px;background:#ffffff;box-shadow:0 1px 10px rgba(0,0,0,.08);display:flex;align-items:center;justify-content:space-between;padding:0 16px;z-index:99;}
+  .gzh-hint{font-size:13px;color:#6b7280;line-height:1.4;}
+  .gzh-hint b{color:#111827;}
+  .gzh-copy{background:#059669;color:#fff;border:0;border-radius:9px;padding:10px 20px;font-size:14px;font-weight:700;cursor:pointer;box-shadow:0 3px 10px rgba(5,150,105,.28);white-space:nowrap;transition:transform .08s,background .15s;}
+  .gzh-copy:hover{background:#047857;}
+  .gzh-copy:active{transform:translateY(1px);}
+  .gzh-toast{position:fixed;top:66px;left:50%;transform:translateX(-50%);background:#111827;color:#fff;padding:11px 20px;border-radius:10px;font-size:14px;font-weight:600;opacity:0;pointer-events:none;transition:opacity .25s;z-index:100;box-shadow:0 6px 20px rgba(0,0,0,.25);max-width:88vw;text-align:center;}
+  .gzh-toast.show{opacity:1;}
+  .gzh-stage{max-width:700px;margin:78px auto 64px;padding:0 8px;}
+  @media(max-width:520px){.gzh-hint{max-width:150px;}}
+</style>
+</head>
+<body>
+<div class="gzh-toolbar">
+  <span class="gzh-hint">👇 下方是排版效果 · 点右侧 <b>复制</b> 直接粘到公众号</span>
+  <button class="gzh-copy" id="gzhCopyBtn" onclick="gzhCopy()">📋 复制到公众号</button>
+</div>
+<div class="gzh-toast" id="gzhToast"></div>
+<div class="gzh-stage">
+  <div id="gzh-content">
+<section style="max-width:677px;margin:0 auto;background:#FFFFFF;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif;color:#1F2937;line-height:1.75;letter-spacing:0.3px;">
+
+  <section style="background:#FFFFFF;border-radius:16px;overflow:hidden;box-shadow:0 4px 20px rgba(37,99,235,0.08);">
+    <section style="background:linear-gradient(135deg,#2563EB,#7C3AED);padding:26px 28px 22px;">
+      <section style="display:flex;align-items:center;gap:8px;margin-bottom:18px;">
+        <span style="width:6px;height:6px;background:#93C5FD;border-radius:50%;display:inline-block;"><span leaf="">&nbsp;</span></span>
+        <span style="font-size:11px;font-weight:700;letter-spacing:3px;color:rgba(255,255,255,0.85);"><span leaf="">真实任务复盘</span></span>
+        <section style="flex:1;height:1px;background:rgba(255,255,255,0.25);"><span leaf="">&nbsp;</span></section>
+        <span style="font-size:10px;color:rgba(255,255,255,0.7);font-weight:500;"><span leaf="">2026.11.09</span></span>
+      </section>
+      <p style="font-size:24px;font-weight:800;color:#FFFFFF;margin:0 0 10px;line-height:1.25;letter-spacing:-0.75px;"><span leaf="">一张收集表到一篇跑团战报</span></p>
+      <p style="font-size:14px;color:rgba(255,255,255,0.75);margin:0;line-height:1.7;letter-spacing:0.3px;"><span leaf="">我用 WorkBuddy 跑完的 5 步，其中 2 步必须由人来做</span></p>
+    </section>
+    <section style="padding:18px 28px;display:flex;align-items:center;justify-content:space-between;">
+      <p style="font-size:12px;color:#6B7280;margin:0;font-weight:500;"><span leaf="">3 步交给 AI · 2 步留在人手里</span></p>
+      <section style="display:flex;gap:6px;">
+        <span style="background:#EEF2FF;color:#2563EB;padding:2px 10px;border-radius:20px;font-size:10px;font-weight:600;"><span leaf="">真实任务</span></span>
+        <span style="background:#EEF2FF;color:#2563EB;padding:2px 10px;border-radius:20px;font-size:10px;font-weight:600;"><span leaf="">人机协作</span></span>
+      </section>
+    </section>
+  </section>
+
+  <!-- 配图 01 封面 -->
+  <section style="background:#FFF;border-radius:12px;padding:6px;border:1px solid #E5E7EB;box-shadow:0 4px 12px -2px rgba(0,0,0,0.08);margin-top:24px;">
+    <section style="margin:0;border-radius:8px;overflow:hidden;">
+      <span leaf=""><img src="images/WorkBuddy最佳实践/01_封面.jpg" style="max-width:100%;height:auto;display:block;margin:0 auto;"></span>
+    </section>
+  </section>
+  <p style="font-size:12px;color:#9CA3AF;text-align:center;margin:0 0 24px;"><span leaf="">— 5 步流程与好好跑队友的真实赛道照片</span></p>
+
+  <section style="background:#F8FAFF;border-left:3px solid #2563EB;padding:16px 18px;margin-top:24px;border-radius:0 12px 12px 0;">
+    <p style="font-size:15px;font-weight:600;color:#1E3A8A;line-height:1.8;margin:0;letter-spacing:0.3px;"><span leaf="">真正好用的 AI 工作流，不是让 AI 把五步全做完，而是把<span style="border-bottom:2px solid #BFDBFE;font-weight:600;color:#111827;"><span leaf="">该人做的两步留在人手里</span></span>。</span></p>
+  </section>
+
+  <p style="font-size:14px;font-weight:700;color:#111827;margin:20px 0 10px;"><span leaf="">本文速览</span></p>
+  <section style="display:flex;gap:8px;margin-bottom:8px;">
+    <span style="flex-shrink:0;width:6px;height:6px;background:#2563EB;border-radius:2px;margin-top:9px;display:inline-block;"><span leaf="">&nbsp;</span></span>
+    <p style="font-size:14px;color:#1F2937;line-height:1.8;margin:0;"><span leaf="">一句话生成 6 字段收集表，<span style="border-bottom:2px solid #BFDBFE;font-weight:600;color:#111827;"><span leaf="">字段为下游而设计</span></span></span></p>
+  </section>
+  <section style="display:flex;gap:8px;margin-bottom:8px;">
+    <span style="flex-shrink:0;width:6px;height:6px;background:#06B6D4;border-radius:2px;margin-top:9px;display:inline-block;"><span leaf="">&nbsp;</span></span>
+    <p style="font-size:14px;color:#1F2937;line-height:1.8;margin:0;"><span leaf="">连图片附件一起回收，<span style="border-bottom:2px solid #BFDBFE;font-weight:600;color:#111827;"><span leaf="">在同一个数据源里闭环</span></span></span></p>
+  </section>
+  <section style="display:flex;gap:8px;">
+    <span style="flex-shrink:0;width:6px;height:6px;background:#7C3AED;border-radius:2px;margin-top:9px;display:inline-block;"><span leaf="">&nbsp;</span></span>
+    <p style="font-size:14px;color:#1F2937;line-height:1.8;margin:0;"><span leaf="">发布调查表与发布公众号，<span style="border-bottom:2px solid #BFDBFE;font-weight:600;color:#111827;"><span leaf="">两处人必须在场</span></span></span></p>
+  </section>
+
+  <section style="height:1px;background:linear-gradient(to right,transparent,#2563EB,#06B6D4,transparent);margin-top:24px;"><span leaf="">&nbsp;</span></section>
+
+  <p style="font-size:14px;color:#1F2937;line-height:1.9;margin:0 0 12px;letter-spacing:0.3px;text-align:left;"><span leaf="">11 月跑马季，跑团里三位队友分别站上了越野、杭马和青马的赛道。成绩、完赛照、赛道相片、赛后感想，散落在各人的手机和聊天记录里。过去做一期战报，最费人的不是写，而是收：催、对名字、翻图、抄成绩。这一次我把整条链路交给 WorkBuddy 跑了一遍，最后留下 5 步，<span style="border-bottom:2px solid #BFDBFE;font-weight:600;color:#111827;"><span leaf="">其中 2 步必须由人来做</span></span>。</span></p>
+
+  <section style="display:flex;align-items:baseline;gap:14px;margin-top:24px;">
+    <span style="font-size:13px;font-weight:800;color:#2563EB;font-variant-numeric:tabular-nums;"><span leaf="">01</span></span>
+    <section style="flex:1;">
+      <p style="font-size:18px;font-weight:700;color:#111827;margin:0 0 4px;letter-spacing:-0.3px;"><span leaf="">起点：一句话，把调查表建出来</span></p>
+      <p style="font-size:12px;color:#9CA3AF;margin:0;"><span leaf="">授权腾讯文档，一句话生成 6 字段收集表</span></p>
+    </section>
+  </section>
+
+  <p style="font-size:14px;color:#1F2937;line-height:1.9;margin:0 0 12px;letter-spacing:0.3px;text-align:left;"><span leaf="">第一步是<span style="border-bottom:2px solid #BFDBFE;font-weight:600;color:#111827;"><span leaf="">授权 WorkBuddy 连接腾讯文档</span></span>，然后只给了一句话：在我的个人／马拉松目录下，新建一张「马拉松成绩收集表」，要有参加了什么马拉松、成绩、是否 PB、成绩照片、跑步相片、感想与体会，并把链接发给我。这一句里其实已经把<span style="border-bottom:2px solid #BFDBFE;font-weight:600;color:#111827;"><span leaf="">下游要用的字段</span></span>说全了。</span></p>
+
+  <p style="font-size:14px;color:#1F2937;line-height:1.9;margin:0 0 12px;letter-spacing:0.3px;text-align:left;"><span leaf="">它没有从空白开始造轮子，而是<span style="border-bottom:2px solid #BFDBFE;font-weight:600;color:#111827;"><span leaf="">先找到目录里已有的收集表</span></span>作参照，复制一份，再重建题目。最终交付的是六个字段：参加了什么马拉松（单选，可手填其他）、成绩（文本，占位提示「如：03小时25分18秒」）、是否 PB、成绩照片（最多 3 张，必填）、跑步相片（最多 6 张，选填）、感想与体会（必填）。表落在指定目录，权限设为<span style="border-bottom:2px solid #BFDBFE;font-weight:600;color:#111827;"><span leaf="">全员可编辑</span></span>，链接直接给到手里。</span></p>
+
+  <p style="font-size:14px;color:#1F2937;line-height:1.9;margin:0 0 12px;letter-spacing:0.3px;text-align:left;"><span leaf="">后来我又补了一句：把本周日比赛的马拉松<span style="border-bottom:2px solid #BFDBFE;font-weight:600;color:#111827;"><span leaf="">按热门度排序</span></span>，加进「参加了什么马拉松」的选项里。它查出 11 月 1 日是「19 场同日」的超级周末，按规模、认证级别（金标、精英标、A 类）和跑者口碑排好序，杭州马拉松以 36000 人规模、唯一金标排在第一位，<span style="border-bottom:2px solid #BFDBFE;font-weight:600;color:#111827;"><span leaf="">19 个选项一次性写回表格</span></span>。</span></p>
+
+  <section style="background:#FFFFFF;border:1px solid #E5E7EB;border-radius:12px;padding:16px 18px;margin-top:24px;display:flex;gap:12px;">
+    <section style="flex-shrink:0;width:24px;height:24px;background:linear-gradient(135deg,#2563EB,#06B6D4);border-radius:6px;color:#FFFFFF;text-align:center;line-height:24px;font-size:13px;font-weight:800;"><span leaf="">i</span></section>
+    <section>
+      <p style="font-size:14px;font-weight:700;color:#111827;margin:0 0 4px;"><span leaf="">最关键的一步藏在字段里</span></p>
+      <p style="font-size:13px;color:#6B7280;line-height:1.7;margin:0;"><span leaf="">这张表最关键的价值，其实不在建表本身，而在字段是一开始就为下游设计好的：把「成绩照片」和「跑步相片」设成图片题，后面才可能自动拿到可排版的素材。如果当初只收文字，第三步就断掉了。</span></p>
+    </section>
+  </section>
+
+  <section style="display:flex;align-items:baseline;gap:14px;margin-top:24px;">
+    <span style="font-size:13px;font-weight:800;color:#2563EB;font-variant-numeric:tabular-nums;"><span leaf="">02</span></span>
+    <section style="flex:1;">
+      <p style="font-size:18px;font-weight:700;color:#111827;margin:0 0 4px;letter-spacing:-0.3px;"><span leaf="">断点：发布调查表，只能我自己点</span></p>
+      <p style="font-size:12px;color:#9CA3AF;margin:0;"><span leaf="">发布按钮没有开放接口，这一步交还给人</span></p>
+    </section>
+  </section>
+
+  <p style="font-size:14px;color:#1F2937;line-height:1.9;margin:0 0 12px;letter-spacing:0.3px;text-align:left;"><span leaf="">表建好、六道题全对、目录和权限都核对过了，但<span style="border-bottom:2px solid #BFDBFE;font-weight:600;color:#111827;"><span leaf="">状态是未发布</span></span>，别人打不开也填不了。WorkBuddy 把原因查得很清楚：腾讯文档的「发布」按钮<span style="border-bottom:2px solid #BFDBFE;font-weight:600;color:#111827;"><span leaf="">只归网页编辑器管</span></span>，官方表单工具清单里没有发布接口，网页内部接口需要浏览器 Cookie 派生的登录态，而连接器票据和开放平台 OAuth 是另外两套授权，互不通用。</span></p>
+
+  <!-- 配图 02 五步流水线 -->
+  <section style="background:#FFF;border-radius:12px;padding:6px;border:1px solid #E5E7EB;box-shadow:0 4px 12px -2px rgba(0,0,0,0.08);margin:0 0 8px;">
+    <section style="margin:0;border-radius:8px;overflow:hidden;">
+      <span leaf=""><img src="images/WorkBuddy最佳实践/02_五步流水线.jpg" style="max-width:100%;height:auto;display:block;margin:0 auto;"></span>
+    </section>
+  </section>
+  <p style="font-size:12px;color:#9CA3AF;text-align:center;margin:0 0 24px;"><span leaf="">— 5 步流水线里，两处人必须在场的环节</span></p>
+
+  <p style="font-size:14px;color:#1F2937;line-height:1.9;margin:0 0 12px;letter-spacing:0.3px;text-align:left;"><span leaf="">于是它停在了<span style="border-bottom:2px solid #BFDBFE;font-weight:600;color:#111827;"><span leaf="">「差最后一键」</span></span>的位置，把表、链接和一句明确的说明交给我：<span style="color:#2563EB;font-weight:700;"><span leaf="">请你点一下发布</span></span>。我点完发布，把链接发到跑团队群里，队友各自填表、上传照片。这一步以及「让真人愿意填」，AI 替不了，也不该替。</span></p>
+
+  <section style="background:#F0FDF4;border-left:3px solid #10B981;border-radius:0 12px 12px 0;padding:14px 18px;margin-top:24px;display:flex;gap:12px;">
+    <section style="flex-shrink:0;width:22px;height:22px;background:#10B981;border-radius:50%;color:#FFFFFF;text-align:center;line-height:22px;font-size:12px;font-weight:800;"><span leaf="">✓</span></section>
+    <section>
+      <p style="font-size:14px;font-weight:700;color:#065F46;margin:0 0 4px;"><span leaf="">一次很干净的边界演示</span></p>
+      <p style="font-size:13px;color:#047857;line-height:1.7;margin:0;"><span leaf="">这不是失败，反而是一次很干净的边界演示：AI 把 99% 做完，把需要账号权限和真实社交动作的 1% 明确交还给人，还把为什么交还说清楚了。</span></p>
+    </section>
+  </section>
+
+  <section style="display:flex;align-items:baseline;gap:14px;margin-top:24px;">
+    <span style="font-size:13px;font-weight:800;color:#2563EB;font-variant-numeric:tabular-nums;"><span leaf="">03</span></span>
+    <section style="flex:1;">
+      <p style="font-size:18px;font-weight:700;color:#111827;margin:0 0 4px;letter-spacing:-0.3px;"><span leaf="">回收：连附件一起下载，再写成稿</span></p>
+      <p style="font-size:12px;color:#9CA3AF;margin:0;"><span leaf="">提交记录与图片附件一起回收，再写成稿</span></p>
+    </section>
+  </section>
+
+  <p style="font-size:14px;color:#1F2937;line-height:1.9;margin:0 0 12px;letter-spacing:0.3px;text-align:left;"><span leaf="">队员填完，第三步让 WorkBuddy 读取收集表里的全部提交记录，<span style="color:#2563EB;font-weight:700;"><span leaf="">包括图片附件</span></span>。文字数据和照片一起回收，<span style="border-bottom:2px solid #BFDBFE;font-weight:600;color:#111827;"><span leaf="">按跑者归档</span></span>，不用再一个个人肉去要原图。</span></p>
+
+  <!-- 配图 03 附件与成绩 -->
+  <section style="background:#FFF;border-radius:12px;padding:6px;border:1px solid #E5E7EB;box-shadow:0 4px 12px -2px rgba(0,0,0,0.08);margin:0 0 8px;">
+    <section style="margin:0;border-radius:8px;overflow:hidden;">
+      <span leaf=""><img src="images/WorkBuddy最佳实践/03_附件与成绩.jpg" style="max-width:100%;height:auto;display:block;margin:0 auto;"></span>
+    </section>
+  </section>
+  <p style="font-size:12px;color:#9CA3AF;text-align:center;margin:0 0 24px;"><span leaf="">— 收集表的图片附件与三位队友的真实成绩</span></p>
+
+  <p style="font-size:14px;color:#1F2937;line-height:1.9;margin:0 0 12px;letter-spacing:0.3px;text-align:left;"><span leaf="">接着直接写公众号文档：从表格里取出三位队友的赛事与成绩，配上各自的赛后感想，组织成<span style="border-bottom:2px solid #BFDBFE;font-weight:600;color:#111827;"><span leaf="">「一人一卡 ＋ 成绩一览 ＋ 赛道相册」</span></span>的结构。真实数据是这样的：蓝雄伟（Allan）柴古唐斯括苍越野赛 25KM，4:27:12，累计爬升 850 米；娃娃杭州马拉松半程，2:01:13；陈鱼乐燕（燕姐）青岛马拉松半程 2:20:29，因是 4 月赛事，单列成往期彩蛋。语录也是<span style="border-bottom:2px solid #BFDBFE;font-weight:600;color:#111827;"><span leaf="">原话</span></span>，比如娃娃那句「坡有点多，太阳也有点大，但路上的风景挺美」。</span></p>
+
+  <p style="font-size:14px;color:#1F2937;line-height:1.9;margin:0 0 12px;letter-spacing:0.3px;text-align:left;"><span leaf="">让我意外的是，<span style="border-bottom:2px solid #BFDBFE;font-weight:600;color:#111827;"><span leaf="">附件这一段省下的时间最多</span></span>。过去最容易出现的是「图在群聊里翻不到」「名字和成绩对不上」「原图被压缩」，现在这些都在<span style="border-bottom:2px solid #BFDBFE;font-weight:600;color:#111827;"><span leaf="">同一个数据源里闭环</span></span>了。</span></p>
+
+  <section style="display:flex;align-items:baseline;gap:14px;margin-top:24px;">
+    <span style="font-size:13px;font-weight:800;color:#2563EB;font-variant-numeric:tabular-nums;"><span leaf="">04</span></span>
+    <section style="flex:1;">
+      <p style="font-size:18px;font-weight:700;color:#111827;margin:0 0 4px;letter-spacing:-0.3px;"><span leaf="">排版：把 Markdown 交给排版技能</span></p>
+      <p style="font-size:12px;color:#9CA3AF;margin:0;"><span leaf="">内容与样式解耦，产出合规 HTML 与预览页</span></p>
+    </section>
+  </section>
+
+  <p style="font-size:14px;color:#1F2937;line-height:1.9;margin:0 0 12px;letter-spacing:0.3px;text-align:left;"><span leaf="">第四步调用<span style="border-bottom:2px solid #BFDBFE;font-weight:600;color:#111827;"><span leaf="">公众号排版技能</span></span>。选主题、把 Markdown 结构映射成章节卡片、成绩大数字卡、成绩一览表、赛道相册与文末 CTA，产出的是一份可以直接粘贴进公众号编辑器的<span style="border-bottom:2px solid #BFDBFE;font-weight:600;color:#111827;"><span leaf="">合规 HTML</span></span>，外加一个带「复制到公众号」按钮的预览页。</span></p>
+
+  <!-- 配图 04 排版成品 -->
+  <section style="background:#FFF;border-radius:12px;padding:6px;border:1px solid #E5E7EB;box-shadow:0 4px 12px -2px rgba(0,0,0,0.08);margin:0 0 8px;">
+    <section style="margin:0;border-radius:8px;overflow:hidden;">
+      <span leaf=""><img src="images/WorkBuddy最佳实践/04_排版成品.jpg" style="max-width:100%;height:auto;display:block;margin:0 auto;"></span>
+    </section>
+  </section>
+  <p style="font-size:12px;color:#9CA3AF;text-align:center;margin:0 0 24px;"><span leaf="">— 战报成品的结构：内容层、样式层、交付层</span></p>
+
+  <p style="font-size:14px;color:#1F2937;line-height:1.9;margin:0 0 12px;letter-spacing:0.3px;text-align:left;"><span leaf="">这一步的价值是<span style="border-bottom:2px solid #BFDBFE;font-weight:600;color:#111827;"><span leaf="">把写作和呈现彻底解耦</span></span>：内容改一句，不用重排一次版式；样式由主题统一管，不会出现这期蓝、下期灰。最终成品是《11 月跑马季，好好跑步履不停》，好好跑健康蓝主题，3 场赛事、3 位队友、<span style="border-bottom:2px solid #BFDBFE;font-weight:600;color:#111827;"><span leaf="">一张成绩一览表</span></span>和一整组赛道相册。</span></p>
+
+  <section style="display:flex;align-items:baseline;gap:14px;margin-top:24px;">
+    <span style="font-size:13px;font-weight:800;color:#2563EB;font-variant-numeric:tabular-nums;"><span leaf="">05</span></span>
+    <section style="flex:1;">
+      <p style="font-size:18px;font-weight:700;color:#111827;margin:0 0 4px;letter-spacing:-0.3px;"><span leaf="">最后一公里：手工发布</span></p>
+      <p style="font-size:12px;color:#9CA3AF;margin:0;"><span leaf="">没有管理员权限，用预览页复制粘贴后手工发布</span></p>
+    </section>
+  </section>
+
+  <p style="font-size:14px;color:#1F2937;line-height:1.9;margin:0 0 12px;letter-spacing:0.3px;text-align:left;"><span leaf="">第五步是人工。这个公众号我<span style="border-bottom:2px solid #BFDBFE;font-weight:600;color:#111827;"><span leaf="">没有管理员权限</span></span>，草稿箱接口用不了，所以走的是最朴素的路：打开预览页，点「复制到公众号」，到编辑器里粘贴、预览、确认，再<span style="border-bottom:2px solid #BFDBFE;font-weight:600;color:#111827;"><span leaf="">手工发布</span></span>。</span></p>
+
+  <section style="border-left:3px solid #2563EB;padding-left:16px;margin-top:24px;">
+    <p style="font-size:15px;color:#111827;line-height:1.8;margin:0 0 6px;font-weight:600;"><span leaf="">整条链路里有两处「人必须在场」：第 02 步的发布调查表，第 05 步的发布公众号。它们都不是能力不足，而是权限与责任本来就该落在人手里。承认这一点，比宣称「一句话全自动出稿」更接近真实的工作流。</span></p>
+    <p style="font-size:11px;color:#9CA3AF;margin:0;"><span leaf="">—— 本次实践小结</span></p>
+  </section>
+
+  <section style="display:flex;align-items:baseline;gap:14px;margin-top:24px;">
+    <span style="font-size:13px;font-weight:800;color:#2563EB;font-variant-numeric:tabular-nums;"><span leaf="">06</span></span>
+    <section style="flex:1;">
+      <p style="font-size:18px;font-weight:700;color:#111827;margin:0 0 4px;letter-spacing:-0.3px;"><span leaf="">成果：这 5 步留下了什么</span></p>
+      <p style="font-size:12px;color:#9CA3AF;margin:0;"><span leaf="">一张表、三个人、一篇稿、一条可复用流水线</span></p>
+    </section>
+  </section>
+
+  <p style="font-size:14px;font-weight:700;color:#111827;margin:20px 0 10px;"><span leaf="">这 5 步留下了什么</span></p>
+  <section style="display:flex;gap:8px;margin-bottom:8px;">
+    <span style="flex-shrink:0;width:6px;height:6px;background:#2563EB;border-radius:2px;margin-top:9px;display:inline-block;"><span leaf="">&nbsp;</span></span>
+    <p style="font-size:14px;color:#1F2937;line-height:1.8;margin:0;"><span leaf="">一张 6 字段的马拉松成绩收集表，含 <span style="border-bottom:2px solid #BFDBFE;font-weight:600;color:#111827;"><span leaf="">19 场赛事的热度排序选项</span></span>，可长期复用</span></p>
+  </section>
+  <section style="display:flex;gap:8px;margin-bottom:8px;">
+    <span style="flex-shrink:0;width:6px;height:6px;background:#06B6D4;border-radius:2px;margin-top:9px;display:inline-block;"><span leaf="">&nbsp;</span></span>
+    <p style="font-size:14px;color:#1F2937;line-height:1.8;margin:0;"><span leaf="">三位队友、三场赛事的成绩与照片，连同<span style="border-bottom:2px solid #BFDBFE;font-weight:600;color:#111827;"><span leaf="">附件一次性回收归档</span></span></span></p>
+  </section>
+  <section style="display:flex;gap:8px;margin-bottom:8px;">
+    <span style="flex-shrink:0;width:6px;height:6px;background:#7C3AED;border-radius:2px;margin-top:9px;display:inline-block;"><span leaf="">&nbsp;</span></span>
+    <p style="font-size:14px;color:#1F2937;line-height:1.8;margin:0;"><span leaf="">一篇结构完整的公众号文档：人物卡、成绩一览、赛道相册、往期彩蛋、结尾互动</span></p>
+  </section>
+  <section style="display:flex;gap:8px;margin-bottom:8px;">
+    <span style="flex-shrink:0;width:6px;height:6px;background:#2563EB;border-radius:2px;margin-top:9px;display:inline-block;"><span leaf="">&nbsp;</span></span>
+    <p style="font-size:14px;color:#1F2937;line-height:1.8;margin:0;"><span leaf="">一份可粘贴的排版 HTML 与<span style="border-bottom:2px solid #BFDBFE;font-weight:600;color:#111827;"><span leaf="">一键复制预览页</span></span>，样稿随改随出</span></p>
+  </section>
+  <section style="display:flex;gap:8px;">
+    <span style="flex-shrink:0;width:6px;height:6px;background:#06B6D4;border-radius:2px;margin-top:9px;display:inline-block;"><span leaf="">&nbsp;</span></span>
+    <p style="font-size:14px;color:#1F2937;line-height:1.8;margin:0;"><span leaf="">一条可复用的 5 步流水线：<span style="border-bottom:2px solid #BFDBFE;font-weight:600;color:#111827;"><span leaf="">建表 → 人工发布与收集 → 下载内容与附件并成稿 → 技能排版 → 人工发布</span></span></span></p>
+  </section>
+
+  <section style="display:flex;align-items:baseline;gap:14px;margin-top:24px;">
+    <span style="font-size:13px;font-weight:800;color:#2563EB;font-variant-numeric:tabular-nums;"><span leaf="">07</span></span>
+    <section style="flex:1;">
+      <p style="font-size:18px;font-weight:700;color:#111827;margin:0 0 4px;letter-spacing:-0.3px;"><span leaf="">真实感受：三个没想到</span></p>
+      <p style="font-size:12px;color:#9CA3AF;margin:0;"><span leaf="">字段设计、边界感与人情味，比提示词更值钱</span></p>
+    </section>
+  </section>
+
+  <p style="font-size:14px;color:#1F2937;line-height:1.9;margin:0 0 12px;letter-spacing:0.3px;text-align:left;"><span leaf="">第一个没想到，<span style="border-bottom:2px solid #BFDBFE;font-weight:600;color:#111827;"><span leaf="">最值钱的是字段设计，不是提示词</span></span>。照片字段在一开始就设成图片题，第三步才能连附件一起拿回来；<span style="border-bottom:2px solid #BFDBFE;font-weight:600;color:#111827;"><span leaf="">上游少一个字段</span></span>，下游就多一轮人工。</span></p>
+
+  <p style="font-size:14px;color:#1F2937;line-height:1.9;margin:0 0 12px;letter-spacing:0.3px;text-align:left;"><span leaf="">第二个没想到，<span style="border-bottom:2px solid #BFDBFE;font-weight:600;color:#111827;"><span leaf="">AI 会主动说「我做不了」很有用</span></span>。发布接口要 Cookie 登录态、开放平台要另一套 OAuth，它没有硬闯，而是<span style="border-bottom:2px solid #BFDBFE;font-weight:600;color:#111827;"><span leaf="">把表做到差一键的状态</span></span>并写清楚原因。这种克制的边界感，比强行绕权限让人放心得多。</span></p>
+
+  <p style="font-size:14px;color:#1F2937;line-height:1.9;margin:0 0 12px;letter-spacing:0.3px;text-align:left;"><span leaf="">第三个没想到，<span style="border-bottom:2px solid #BFDBFE;font-weight:600;color:#111827;"><span leaf="">手工环节反而让交付更可信</span></span>。调查表由我发到队群，公众号由我确认后发布，队友看到的是熟悉的人在收资料、在发战报，<span style="border-bottom:2px solid #BFDBFE;font-weight:600;color:#111827;"><span leaf="">AI 只是躲在后面把杂活干完了</span></span>。对跑团这种讲人情的场景，这点很重要。</span></p>
+
+  <section style="border-top:3px solid #2563EB;padding:24px 8px 8px;margin-top:24px;">
+    <p style="font-size:10px;font-weight:700;letter-spacing:3px;color:#2563EB;margin:0 0 12px;"><span leaf="">一句话总结</span></p>
+    <p style="font-size:15px;font-weight:700;color:#111827;line-height:1.8;margin:0 0 8px;"><span leaf="">把数据入口和交付出口留给人和权限，把中间的搬运、整理、成稿、排版交给 AI。</span></p>
+    <p style="font-size:13px;color:#6B7280;line-height:1.8;margin:0;"><span leaf="">这不是五个自动化步骤，而是一条人机各司其职的流水线。</span></p>
+  </section>
+
+  <section style="display:flex;gap:8px;margin-top:24px;">
+    <span style="display:inline-block;background:#EEF2FF;color:#2563EB;font-size:13px;font-weight:700;padding:5px 14px;border-radius:20px;"><span leaf="">#WorkBuddy</span></span>
+    <span style="display:inline-block;background:#EEF2FF;color:#2563EB;font-size:13px;font-weight:700;padding:5px 14px;border-radius:20px;"><span leaf="">#Hy4</span></span>
+  </section>
+
+  <p style="font-size:14px;color:#1F2937;line-height:1.9;margin:24px 0 0;letter-spacing:0.3px;text-align:left;"><span leaf="">我是小智，AI 资讯站作者，也在记录 AI 工具跑真实任务的过程。</span></p>
+  <p style="font-size:14px;color:#1F2937;line-height:1.9;margin:0 0 12px;letter-spacing:0.3px;text-align:left;"><span leaf="">如果你觉得今天这篇有收获，欢迎<span style="color:#2563EB;font-weight:700;"><span leaf="">点赞、在看、转发</span></span>三连，我们下篇见。</span></p>
+
+  <section style="background:linear-gradient(135deg,#2563EB,#7C3AED);border-radius:12px;padding:22px 24px;margin-top:24px;text-align:center;">
+    <p style="font-size:16px;font-weight:800;color:#FFFFFF;margin:0 0 6px;letter-spacing:0.5px;"><span leaf="">你也有一次 AI 帮你干完的真实任务吗？</span></p>
+    <p style="font-size:12px;color:rgba(255,255,255,0.8);margin:0 0 14px;"><span leaf="">欢迎在评论区聊聊你的人机分工</span></p>
+    <span style="display:inline-block;background:#FFFFFF;color:#2563EB;font-size:13px;font-weight:700;padding:8px 22px;border-radius:24px;"><span leaf="">分享你的实践</span></span>
+  </section>
+
+  <section style="background:#FFFFFF;border:1.5px solid #2563EB;border-radius:12px;padding:18px 20px;margin-top:24px;display:flex;align-items:center;gap:14px;">
+    <span leaf=""><img src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/zeT1IrhsLLib9UkBbgKv2A7jfpyv4T5O3uAscIOuib1wHH4NibKALu7iaeSER3aC9jgFPZPgvHib0LWgYd5hhs5KjEvIcRia2aua48aUibYFNvibf2g/0?wx_fmt=jpeg&from=appmsg" alt="公众号二维码" style="width:84px;height:84px;display:block;flex-shrink:0;border-radius:10px;"></span>
+    <section style="flex:1;min-width:0;">
+      <p style="font-size:15px;font-weight:800;color:#111827;margin:0 0 4px;"><span leaf="">小智</span></p>
+      <p style="font-size:12px;color:#6B7280;line-height:1.6;margin:0 0 6px;"><span leaf="">AI 资讯站。只报真事，不制造焦虑。</span></p>
+      <p style="font-size:11px;font-weight:600;color:#2563EB;margin:0;"><span leaf="">长按识别二维码 · 关注不迷路</span></p>
+    </section>
+    <span style="flex-shrink:0;background:#2563EB;color:#FFFFFF;font-size:12px;font-weight:700;padding:6px 14px;border-radius:20px;"><span leaf="">关注</span></span>
+  </section>
+
+  <p style="font-size:13px;font-weight:700;color:#9CA3AF;margin:20px 0 8px;padding-left:12px;border-left:3px solid #E5E7EB;line-height:1.5;"><span leaf="">事实依据</span></p>
+  <p style="font-size:12px;color:#9CA3AF;line-height:1.8;margin:0 0 10px;letter-spacing:0.3px;text-align:left;"><span leaf="">2026 年 11 月 1 日，WorkBuddy 在腾讯文档创建 6 字段「马拉松成绩收集表」（赛事、成绩、是否 PB、成绩照片、跑步相片、感想体会），链接 docs.qq.com/form/page/DWFVUQk1MdHNvTWpE；19 场赛事按规模与认证级别排入选项，杭州马拉松（36000 人、金标）居首。战报《11 月跑马季，好好跑步履不停》记录 3 位队友：Allan 25KM 4:27:12、娃娃杭马半程 2:01:13、燕姐青马半程 2:20:29。来源：WorkBuddy 分享页对话数据、战报成品、活动页（征集期 11 月 4—15 日）。具体以官方最新公布为准。</span></p>
+  <p style="font-size:12px;color:#9CA3AF;line-height:1.8;margin:0 0 24px;letter-spacing:0.3px;text-align:left;"><span leaf="">核查时间：2026 年 11 月 9 日。</span></p>
+
+  <!-- 组件32 页脚签名条（随机名言版） -->
+  <section style="padding:20px 0;margin-top:24px;text-align:center;">
+    <p style="font-size:12px;font-weight:600;color:#1E3A8A;line-height:1.9;margin:0 0 10px;letter-spacing:0.5px;"><span leaf="">小智：真正强大的人，是让科技为他服务的人。</span></p>
+    <section style="display:flex;align-items:center;gap:8px;justify-content:center;">
+      <section style="flex:0 0 60px;height:1px;background:linear-gradient(to right,transparent,#2563EB);"><span leaf="">&nbsp;</span></section>
+      <span style="font-size:10px;color:#2563EB;font-weight:700;"><span leaf="">▲</span></span>
+      <section style="flex:0 0 60px;height:1px;background:linear-gradient(to left,transparent,#2563EB);"><span leaf="">&nbsp;</span></section>
+    </section>
+  </section>
+
+</section>
+  </div>
+</div>
+<script>
+  function gzhShowToast(msg){
+    var t=document.getElementById('gzhToast');
+    t.textContent=msg;t.classList.add('show');
+    clearTimeout(t._timer);
+    t._timer=setTimeout(function(){t.classList.remove('show');},2800);
+  }
+  function gzhCopy(){
+    var el=document.getElementById('gzh-content');
+    // 选中渲染后的富文本节点并复制（等价于手动 Ctrl+A / Ctrl+C，保留全部样式）
+    var range=document.createRange();
+    range.selectNodeContents(el);
+    var sel=window.getSelection();
+    sel.removeAllRanges();
+    sel.addRange(range);
+    var ok=false;
+    try{ok=document.execCommand('copy');}catch(e){ok=false;}
+    sel.removeAllRanges();
+    var btn=document.getElementById('gzhCopyBtn');
+    if(ok){
+      gzhShowToast('✅ 已复制！去公众号编辑器按 Ctrl/⌘+V 粘贴即可');
+      var old=btn.textContent;btn.textContent='✅ 已复制';
+      setTimeout(function(){btn.textContent=old;},2200);
+    }else{
+      gzhShowToast('⚠ 自动复制失败，请手动全选(Ctrl/⌘+A)再复制(Ctrl/⌘+C)');
+    }
+  }
+</script>
+</body>
+</html>

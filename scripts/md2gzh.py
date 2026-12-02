@@ -51,6 +51,9 @@ THEMES = {
     "purple-white": dict(label="紫白创想", main="#7C3AED", deep="#6D28D9",
                          light="#F5F3FF", line="#EDE9FE", under="#DDD6FE",
                          rgb="124,58,237"),
+    "xhs-red": dict(label="小红书红", main="#FF2442", deep="#D81B3A",
+                    light="#FFF1F3", line="#FFD6DE", under="#FF9BB0",
+                    rgb="255,36,66"),
 }
 
 C_MAIN = THEMES["red-white"]["main"]
@@ -369,6 +372,13 @@ def render_block(blk):
     mm = re.match(r"^!\[(.*?)\]\((.*?)\)$", head)
     if mm:
         return (image_block(mm.group(2), mm.group(1)), None, None)
+
+    if head.startswith("```"):
+        code_lines = blk[1:-1] if len(blk) > 1 and blk[-1].strip().startswith("```") else blk[1:]
+        code = "<br>".join(escape(l).replace(" ", "&nbsp;") for l in code_lines)
+        return ('    <section style="background:#F6F7F9;border:1px solid %s;border-radius:8px;'
+                'padding:14px 16px;margin-bottom:20px;font-family:Menlo,Consolas,monospace;'
+                'font-size:13px;color:#374151;line-height:1.7;">%s</section>' % (C_LINE, code), None, None)
 
     if head.startswith("|"):
         rows = []
