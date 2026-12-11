@@ -19,3 +19,9 @@ Thumbs.db
 generated-images/
 posters/
 docs/*.pdf
+
+# 第三方原始视频素材（96MB，仅本地留档，不进公开仓库）
+images/第174期/视频原片/
+
+# 形象处理测试产物
+images/小智动作/测试/
